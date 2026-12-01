@@ -1,3 +1,2 @@
-// Facebook may deny third-party timeline iframes because of browser privacy
-// settings. Keep the update surface useful and visible without a blank frame.
-document.documentElement.classList.add('facebook-direct-link');
+// Keep the direct updates link available if Facebook blocks the embedded timeline.
+document.documentElement.classList.add('facebook-timeline');
