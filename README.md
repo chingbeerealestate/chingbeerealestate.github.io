@@ -1,0 +1,4 @@
+# CHINGBEE Real Estate portfolio
+Static site, no listings, private inventory, analytics or server. Original supplied logo and portrait web derivative. Facebook timeline loads only after visitor chooses to load it; direct link always available. Meta may restrict embedded content.
+
+Deploy: create a public repository named `YOUR-USERNAME.github.io` for an account-level site, or use a project repository. Upload the contents of this folder (index.html, style.css, script.js, assets/ and .nojekyll) to main at repository root. Settings > Pages > Deploy from a branch > main / (root) > Save. Check the live URL in Pages after deployment. Test contact links and the actual Facebook timeline on the public domain. No client identity/name was inferred from the portrait. Confirm public photo permission and current registration details before launch.
